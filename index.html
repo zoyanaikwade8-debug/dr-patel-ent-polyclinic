@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Patel's ENT Polyclinic | Virar</title>
+  <!-- Google Fonts for clean medical typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">
+        <span class="brand-title">Dr. Patel's</span>
+        <span class="brand-subtitle">ENT POLYCLINIC</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#hours">Hours</a>
+        <a href="#specialists">Specialists</a>
+        <a href="#location" class="btn-outline">Find us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero & Consultation Hours Section -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <!-- Left Column: Hero Text -->
+      <div class="hero-text">
+        <span class="badge">VIRAR ENT CARE</span>
+        <h1>Dr. Patel's<br>ENT Polyclinic</h1>
+        <p class="hero-sub">Speech Therapy &amp; Hearing Aid Center</p>
+        <p class="hero-desc">
+          Specialist consultation for ENT, speech and hearing disorders in a welcoming clinical setting.
+        </p>
+        <div class="hero-actions">
+          <a href="#location" class="btn-primary">Find us</a>
+          <a href="tel:9049721428" class="btn-secondary">Call 9049721428</a>
+        </div>
+      </div>
+
+      <!-- Right Column: Consultation Hours Card -->
+      <div class="hours-card" id="hours">
+        <div class="card-header">
+          <span class="card-label">CONSULTATION HOURS</span>
+          <div class="day-selector">
+            <select id="daySelect" aria-label="Select Day">
+              <option value="Monday" selected>Monday</option>
+              <option value="Tuesday">Tuesday</option>
+              <option value="Wednesday">Wednesday</option>
+              <option value="Thursday">Thursday</option>
+              <option value="Friday">Friday</option>
+              <option value="Saturday">Saturday</option>
+              <option value="Sunday">Sunday</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="timings-list" id="timingsList">
+          <div class="timing-row">
+            <span class="shift">Morning</span>
+            <span class="time">9:30 am &ndash; 11:30 am</span>
+          </div>
+          <div class="timing-row">
+            <span class="shift">Evening</span>
+            <span class="time">5:00 pm &ndash; 6:30 pm</span>
+          </div>
+        </div>
+
+        <p class="notice-text">Please call before visiting.</p>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="label">Clinic phone</span>
+            <a href="tel:9049721428" class="value">9049721428</a>
+          </div>
+          <div class="contact-item">
+            <span class="label">Alternate phone</span>
+            <a href="tel:9325728316" class="value">9325728316</a>
+          </div>
+          <div class="contact-item">
+            <span class="label">Location</span>
+            <span class="value">Virar (W), Palghar</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specialists Section -->
+  <section class="specialists-section" id="specialists">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">OUR SPECIALISTS</span>
+        <h2>Experienced care, close to home.</h2>
+        <p>Meet the doctors listed at Dr. Patel's ENT Polyclinic.</p>
+      </div>
+
+      <div class="doctors-grid">
+        <!-- Doctor 01 -->
+        <div class="doctor-card">
+          <div class="doc-top">
+            <span class="doc-role">ENT SPECIALIST</span>
+            <span class="doc-num">01</span>
+          </div>
+          <h3>Dr. B. M. Patel</h3>
+          <p class="doc-qual">M.S. ENT, B.O.M., D.O.R.L. (Bom.)</p>
+          <ul class="doc-expertise">
+            <li>ENT &amp; Cancer Surgeon</li>
+            <li>Specialist - Laser &amp; Ear Microsurgery</li>
+          </ul>
+        </div>
+
+        <!-- Doctor 02 -->
+        <div class="doctor-card">
+          <div class="doc-top">
+            <span class="doc-role">SPEECH &amp; HEARING SPECIALIST</span>
+            <span class="doc-num">02</span>
+          </div>
+          <h3>Dr. Vandana B. Patel</h3>
+          <p class="doc-qual">M.S. ENT, D.O.R.L. (Bom.)</p>
+          <ul class="doc-expertise">
+            <li>Specialist in Speech &amp; Hearing Disorders</li>
+            <li>All Type of Hearing Aids</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Visiting Hospitals Strip -->
+      <div class="visiting-box">
+        <div class="visiting-title">
+          <span class="badge">ALSO AVAILABLE AT</span>
+          <p>Visiting ENT surgeon</p>
+        </div>
+        <div class="hospitals-list">
+          <div class="hospital-item">
+            <h4>Sanjivani Hospital</h4>
+            <span>Virar (W)</span>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clinic Address & Stylized Map Section -->
+  <section class="location-section" id="location">
+    <div class="container location-grid">
+      <div class="address-info">
+        <span class="badge">CLINIC ADDRESS</span>
+        <h2>Come visit us in Virar.</h2>
+        <address class="clinic-address">
+          102, 1st Floor, Kasarani Building,<br>
+          Vithal Mandir Complex, Virar,<br>
+          Aqashi Road, Virar (W),<br>
+          Dist. Palghar
+        </address>
+        <div class="qr-box">
+          <img id="locationQrImg" alt="Scan to open clinic location in Google Maps" />
+          <div class="qr-info">
+            <strong>Scan for Directions</strong>
+            <span>Point your phone camera to open Google Maps</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Custom Minimalist Stylized Map Card (Matches Screenshot) -->
+      <div class="map-card">
+        <div class="map-canvas">
+          <!-- Decorative Map Blocks -->
+          <div class="map-block block-1"></div>
+          <div class="map-block block-2"></div>
+          <div class="map-block block-3"></div>
+          
+          <!-- Road & Area Labels -->
+          <span class="map-road-label">Aqashi Road</span>
+          <span class="map-area-label">Virar (W)</span>
+
+          <!-- Center Clinic Pin -->
+          <a 
+            href="https://www.google.com/maps/search/?api=1&query=Kasarani+Building+Vithal+Mandir+Complex+Agashi+Road+Virar+West"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="map-pin-badge"
+            title="Click to view on Google Maps"
+          >
+            <span class="pin-dot"></span>
+            <div class="pin-text">
+              <strong>Dr. Patel's</strong>
+              <span>ENT Polyclinic</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <strong>Dr. Patel's ENT Polyclinic</strong>
+        <span>Speech Therapy &amp; Hearing Aid Center &bull; Virar (W)</span>
+      </div>
+      <div class="footer-right">
+        <a href="tel:9049721428">9049721428</a>
+        <span class="divider">&bull;</span>
+        
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
